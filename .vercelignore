@@ -1,0 +1,14 @@
+/.env
+/.env.*
+/node_modules
+/vendor
+/storage/*.key
+/storage/logs/*.log
+/public/build
+/public/hot
+/public/storage
+/tests
+/bash.exe.stackdump
+/db_toko_outdoor
+/laravel
+/database/database.sqlite
